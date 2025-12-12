@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Fundamentals - Quick Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1 {
+            color: #E34F26; /* Git-like red/orange */
+            border-bottom: 2px solid #E34F26;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #007ACC; /* Visual Studio Code / Developer Blue */
+            margin-top: 30px;
+        }
+        .concept, .command-section {
+            background-color: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .concept p strong {
+            color: #555;
+        }
+        code {
+            background-color: #eee;
+            color: #c7254e;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 1.1em;
+            display: inline-block; /* ensures padding works */
+            margin-bottom: 5px;
+        }
+        pre {
+            background-color: #282c34; /* Dark background for code block */
+            color: #abb2bf;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .command-desc {
+            margin-bottom: 10px;
+            padding-left: 10px;
+            border-left: 3px solid #007ACC;
+        }
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 Git Fundamentals - Quick Learning Guide</h1>
+
+    <div class="concept">
+        <h2>💡 The Three States of Git</h2>
+        <p>Git manages your files through a lifecycle. </p>
+        <ul>
+            <li><strong>1. Working Directory:</strong> Where you are currently editing your files. (Unmodified/Modified files).</li>
+            <li><strong>2. Staging Area (Index):</strong> A temporary area where you prepare changes (files) to be included in the next commit.</li>
+            <li><strong>3. Git Repository:</strong> Where Git permanently stores the metadata and object database for your project. (Committed files).</li>
+        </ul>
+    </div>
+
+    <div class="command-section">
+        <h2>⚙️ Basic Local Git Commands</h2>
+
+        <div class="command-desc">
+            <h3>Initializing a Project</h3>
+            <p>Creates a new Git repository in the current directory.</p>
+            <pre><code>git init</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Checking Status</h3>
+            <p>Shows the state of the working directory and the staging area (which files are modified, staged, etc.).</p>
+            <pre><code>git status</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Staging Changes</h3>
+            <p>Moves changes from the **Working Directory** to the **Staging Area**.</p>
+            <pre><code>git add filename.txt</code></pre>
+            <p>To stage all changes:</p>
+            <pre><code>git add .</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Committing Changes</h3>
+            <p>Permanently records the staged snapshot into the **Git Repository** history.</p>
+            <pre><code>git commit -m "A short, descriptive message about the changes"</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Viewing History</h3>
+            <p>Shows a chronological list of commits.</p>
+            <pre><code>git log</code></pre>
+        </div>
+    </div>
+
+    <div class="command-section">
+        <h2>☁️ Basic Remote Git Commands (GitHub/GitLab)</h2>
+        
+        <div class="command-desc">
+            <h3>Cloning a Repository</h3>
+            <p>Downloads an existing repository from a remote server (like GitHub) to your local machine.</p>
+            <pre><code>git clone [repository-url]</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Pushing Changes</h3>
+            <p>Uploads your local committed changes to the remote repository.</p>
+            <pre><code>git push origin main</code></pre>
+        </div>
+
+        <div class="command-desc">
+            <h3>Pulling Changes</h3>
+            <p>Downloads new changes and commits from the remote repository to your local branch.</p>
+            <pre><code>git pull origin main</code></pre>
+        </div>
+    </div>
+
+</body>
+</html>
